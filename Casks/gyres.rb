@@ -1,6 +1,6 @@
 cask "gyres" do
-  version "0.141.0"
-  sha256 "37bf2461ede0957ea3ab1671b3c884a97a4d3029f8cc5f2cc4dd9abb57e15b94"
+  version "0.141.1"
+  sha256 "bd7bfdb4b847521d78e59dd96840ba47a80cc154654c4ceb73d5c3f9b71359ed"
 
   url "https://github.com/windword-labs/gyres-releases/releases/download/v#{version}/Gyres-darwin-arm64.zip"
   name "Gyres"
